@@ -3,10 +3,11 @@
    icon) when the site registers a service worker that answers fetches.
    It also makes the app open instantly and work without signal. */
 
-var VERSION = 'rams-electric-v6';
+var VERSION = 'rams-electric-v7';
 var SHELL = [
   './',
   './index.html',
+  './inter.woff2',
   './manifest.webmanifest'
 ];
 
